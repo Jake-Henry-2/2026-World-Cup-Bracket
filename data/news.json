@@ -1,7 +1,14 @@
 {
-  "lastUpdated": "2026-12-02T02:38:00.019Z",
+  "lastUpdated": "2026-12-03T01:03:36.978Z",
   "source": "ESPN",
   "articles": [
+    {
+      "headline": "Dylan Tombides' legacy lives on at FIFA Under-17 World Cup",
+      "description": "As part of this year's U17 World Cup, nearly every player has been offered the chance to learn who Dylan Tombides is and the legacy his family has forged in his honour since his death.",
+      "published": "2026-12-02T08:13:24Z",
+      "link": "https://www.espn.com/soccer/story/_/id/50586803/fifa-u17-world-cup-dylan-tombides-legacy-australia",
+      "image": "https://a.espncdn.com/photo/2026/1125/r1750879_1296x729_16-9.jpg"
+    },
     {
       "headline": "Messi tracker: Goals, assists, key moments in 2026",
       "description": "ESPN provides game-by-game analysis of Lionel Messi's performances for Inter Miami and Argentina.",
@@ -36,13 +43,6 @@
       "published": "2026-11-24T23:07:05Z",
       "link": "https://www.espn.com/soccer/story/_/id/50585622/leaked-fifa-documents-96-year-world-cup-selloff",
       "image": "https://a.espncdn.com/photo/2026/0731/r1695859_1296x729_16-9.jpg"
-    },
-    {
-      "headline": "CONMEBOL backs Infantino's reelection as FIFA president",
-      "description": "Support for the reelection of FIFA president Gianni Infantino was reaffirmed by the 10 members of CONMEBOL on Friday.",
-      "published": "2026-11-20T19:51:36Z",
-      "link": "https://www.espn.com/soccer/story/_/id/50542739/conmebol-backs-infantino-reelection-fifa-president",
-      "image": "https://a.espncdn.com/photo/2025/0410/r1476780_1296x729_16-9.jpg"
     }
   ]
 }

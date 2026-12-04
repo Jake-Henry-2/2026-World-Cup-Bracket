@@ -1,7 +1,14 @@
 {
-  "lastUpdated": "2026-12-03T01:03:36.978Z",
+  "lastUpdated": "2026-12-04T01:57:08.817Z",
   "source": "ESPN",
   "articles": [
+    {
+      "headline": "Players' Council wants seats, votes at FIFA's top table",
+      "description": "A group of former and current players asked FIFA for formal recognition with a request for two voting seats on the governing body's ruling council.",
+      "published": "2026-12-03T16:15:17Z",
+      "link": "https://www.espn.com/soccer/story/_/id/50675901/players-council-wants-seats-votes-fifa-council",
+      "image": "https://a.espncdn.com/photo/2023/1230/r1271950_1296x729_16-9.jpg"
+    },
     {
       "headline": "Dylan Tombides' legacy lives on at FIFA Under-17 World Cup",
       "description": "As part of this year's U17 World Cup, nearly every player has been offered the chance to learn who Dylan Tombides is and the legacy his family has forged in his honour since his death.",
@@ -36,13 +43,6 @@
       "published": "2026-11-25T02:11:10Z",
       "link": "https://www.espn.com/soccer/story/_/id/50587357/guardiola-embarrassed-italy-national-team-next",
       "image": "https://a.espncdn.com/photo/2026/0729/r1695077_1296x729_16-9.jpg"
-    },
-    {
-      "headline": "Leaked FIFA documents show 96-year plan for stakes in WC sell-off",
-      "description": "Gianni Infantino's failed private equity plan that started the biggest crisis of his FIFA presidency intended to sell stakes in the FIFA World Cup for 96 years.",
-      "published": "2026-11-24T23:07:05Z",
-      "link": "https://www.espn.com/soccer/story/_/id/50585622/leaked-fifa-documents-96-year-world-cup-selloff",
-      "image": "https://a.espncdn.com/photo/2026/0731/r1695859_1296x729_16-9.jpg"
     }
   ]
 }

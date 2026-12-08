@@ -1,7 +1,14 @@
 {
-  "lastUpdated": "2026-12-08T05:10:42.530Z",
+  "lastUpdated": "2026-12-08T16:43:36.188Z",
   "source": "ESPN",
   "articles": [
+    {
+      "headline": "China, South Korea lead 8 Asian countries backing Infantino FIFA reelection",
+      "description": "China and South Korea as well as six other Asian countries have publicly backed FIFA president Gianni Infantino for reelection.",
+      "published": "2026-12-08T11:54:44Z",
+      "link": "https://www.espn.com/soccer/story/_/id/50721263/china-south-korea-8-asian-countries-fifa-infantino",
+      "image": "https://a.espncdn.com/photo/2026/1015/r1731163_1296x729_16-9.jpg"
+    },
     {
       "headline": "Players' Council wants seats, votes at FIFA's top table",
       "description": "A group of former and current players asked FIFA for formal recognition with a request for two voting seats on the governing body's ruling council.",
@@ -36,13 +43,6 @@
       "published": "2026-11-25T13:59:05Z",
       "link": "https://www.espn.com/soccer/story/_/id/50592349/infantino-challenger-tashima-term-limits-fifa-president",
       "image": "https://a.espncdn.com/photo/2026/1015/r1731163_1296x729_16-9.jpg"
-    },
-    {
-      "headline": "Guardiola 'embarrassed' to say no to Italy, national team my 'next step'",
-      "description": "Pep Guardiola said he felt \"embarrassed\" to turn down the head coaching position with Italy, but added he could return to coaching in the future and, if he did, would like to do it with a national team.",
-      "published": "2026-11-25T02:11:10Z",
-      "link": "https://www.espn.com/soccer/story/_/id/50587357/guardiola-embarrassed-italy-national-team-next",
-      "image": "https://a.espncdn.com/photo/2026/0729/r1695077_1296x729_16-9.jpg"
     }
   ]
 }

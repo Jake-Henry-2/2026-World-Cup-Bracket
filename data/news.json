@@ -1,7 +1,28 @@
 {
-  "lastUpdated": "2026-12-11T10:52:23.638Z",
+  "lastUpdated": "2026-12-12T03:53:36.087Z",
   "source": "ESPN",
   "articles": [
+    {
+      "headline": "USWNT clash headlines massive WWC tests for Philippines",
+      "description": "The Filipinas will face the United States, Sweden and Republic of Ireland in Group H of the FIFA Women's World Cup.",
+      "published": "2026-12-12T01:27:12Z",
+      "link": "https://www.espn.com/video/clip/_/id/50756241/uswnt-clash-headlines-massive-wwc-tests-philippines",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/dm_261211_Basketball_Presser_USWNT_clash_headlines_massive_WWC_tests_for_Philippines_20261212_NO_TARGE/dm_261211_Basketball_Presser_USWNT_clash_headlines_massive_WWC_tests_for_Philippines_20261212_NO_TARGE.jpg"
+    },
+    {
+      "headline": "AP sources: Netflix wins U.S. World Cup broadcast rights for 2030, 2034",
+      "description": "Netflix has won the U.S. rights to stream the 2030 and 2034 men's World Cups, three people with knowledge of the negotiations told The Associated Press on Friday.",
+      "published": "2026-12-11T18:28:06Z",
+      "link": "https://www.espn.com/soccer/story/_/id/50752979/netflix-wins-us-world-cup-broadcast-rights-2030-2034-ap-sources",
+      "image": "https://a.espncdn.com/photo/2026/0729/r1695066_1296x729_16-9.jpg"
+    },
+    {
+      "headline": "FIFA cancels in-person The Best gala with online relaunch planned for 2027",
+      "description": "FIFA said there will be no in-person gala for the 2026 The Best awards ceremony with an online relaunch set for 2027.",
+      "published": "2026-12-11T17:21:21Z",
+      "link": "https://www.espn.com/soccer/story/_/id/50752626/fifa-cancels-best-gala-online-relaunch-dubai-2027",
+      "image": "https://a.espncdn.com/photo/2026/1210/r1758415_1296x729_16-9.jpg"
+    },
     {
       "headline": "China, South Korea lead 8 Asian countries backing Infantino FIFA reelection",
       "description": "China and South Korea as well as six other Asian countries have publicly backed FIFA president Gianni Infantino for reelection.",
@@ -22,27 +43,6 @@
       "published": "2026-12-02T08:13:24Z",
       "link": "https://www.espn.com/soccer/story/_/id/50586803/fifa-u17-world-cup-dylan-tombides-legacy-australia",
       "image": "https://a.espncdn.com/photo/2026/1125/r1750879_1296x729_16-9.jpg"
-    },
-    {
-      "headline": "Messi tracker: Goals, assists, key moments in 2026",
-      "description": "ESPN provides game-by-game analysis of Lionel Messi's performances for Inter Miami and Argentina.",
-      "published": "2026-11-28T04:17:12Z",
-      "link": "https://www.espn.com/soccer/story/_/id/47978642/lionel-messi-2026-tracker-inter-miami-argentina-games-goals-assists-stats",
-      "image": "https://a.espncdn.com/photo/2026/1011/r1729118_1296x729_16-9.jpg"
-    },
-    {
-      "headline": "Ronaldo on Harry Kane's 'deserved' Ballon d'Or: 'The No. 9 is back'",
-      "description": "Ronaldo has said that Harry Kane's Ballon d'Or was \"well deserved\" and that he was delighted to see a fellow No. 9 win the award.",
-      "published": "2026-11-27T10:57:21Z",
-      "link": "https://www.espn.com/soccer/story/_/id/50610076/ronaldo-harry-kane-ballon-dor-stick-football-disney+",
-      "image": "https://a.espncdn.com/photo/2026/1127/r1751972_1296x729_16-9.jpg"
-    },
-    {
-      "headline": "Infantino challenger Tashima wants term limits for FIFA president",
-      "description": "FIFA presidential candidate Kohzo Tashima blasted Gianni Infantino for seeking a fourth term.",
-      "published": "2026-11-25T13:59:05Z",
-      "link": "https://www.espn.com/soccer/story/_/id/50592349/infantino-challenger-tashima-term-limits-fifa-president",
-      "image": "https://a.espncdn.com/photo/2026/1015/r1731163_1296x729_16-9.jpg"
     }
   ]
 }

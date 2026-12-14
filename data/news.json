@@ -1,7 +1,14 @@
 {
-  "lastUpdated": "2026-12-13T23:41:38.083Z",
+  "lastUpdated": "2026-12-14T10:59:54.035Z",
   "source": "ESPN",
   "articles": [
+    {
+      "headline": "Former FIFA, NBA execs, Real Madrid external advisor unite to fight stadium decay in Africa",
+      "description": "A new 29-member African Collaborations Group (ACG) advisory board is engaging African governments to ensure sporting facilities do not go to waste.",
+      "published": "2026-12-14T10:27:58Z",
+      "link": "https://www.espn.com/espn/story/_/id/50778264/former-fifa-nba-execs-real-madrid-external-advisor-unite-fight-stadium-decay-africa",
+      "image": "https://a.espncdn.com/photo/2017/0729/r237513_1296x729_16-9.jpg"
+    },
     {
       "headline": "USWNT clash headlines massive WWC tests for Philippines",
       "description": "The Filipinas will face the United States, Sweden and Republic of Ireland in Group H of the FIFA Women's World Cup.",
@@ -36,13 +43,6 @@
       "published": "2026-12-03T16:15:17Z",
       "link": "https://www.espn.com/soccer/story/_/id/50675901/players-council-wants-seats-votes-fifa-council",
       "image": "https://a.espncdn.com/photo/2023/1230/r1271950_1296x729_16-9.jpg"
-    },
-    {
-      "headline": "Dylan Tombides' legacy lives on at FIFA Under-17 World Cup",
-      "description": "As part of this year's U17 World Cup, nearly every player has been offered the chance to learn who Dylan Tombides is and the legacy his family has forged in his honour since his death.",
-      "published": "2026-12-02T08:13:24Z",
-      "link": "https://www.espn.com/soccer/story/_/id/50586803/fifa-u17-world-cup-dylan-tombides-legacy-australia",
-      "image": "https://a.espncdn.com/photo/2026/1125/r1750879_1296x729_16-9.jpg"
     }
   ]
 }

@@ -1,7 +1,28 @@
 {
-  "lastUpdated": "2026-12-16T15:01:41.961Z",
+  "lastUpdated": "2026-12-16T22:35:40.053Z",
   "source": "ESPN",
   "articles": [
+    {
+      "headline": "FIFA shuts down plan for 64-team World Cup in 2030, entry quotas agreed for 48",
+      "description": "FIFA shut down a proposal for a 64-team men's World Cup in 2030 by confirming entry quotas Thursday for another edition of 48 teams.",
+      "published": "2026-12-16T17:01:18Z",
+      "link": "https://www.espn.com/soccer/story/_/id/50800034/fifa-shuts-plan-64-team-2030-world-cup",
+      "image": "https://a.espncdn.com/photo/2026/0810/r1700041_1296x729_16-9.jpg"
+    },
+    {
+      "headline": "FIFA to refocus Peace Prize after backlash to awarding it to President Trump",
+      "description": "FIFA will \"relaunch\" its controversial Peace Prize following widespread criticism over handing the inaugural award to U.S. President Donald Trump.",
+      "published": "2026-12-16T17:49:12Z",
+      "link": "https://www.espn.com/soccer/story/_/id/50799464/fifa-refocus-peace-prize-football-award-president-trump",
+      "image": "https://a.espncdn.com/photo/2026/1216/r1760717_1296x729_16-9.jpg"
+    },
+    {
+      "headline": "FIFA Council OKs three direct qualifying spots for CONMEBOL in 2030",
+      "description": "The FIFA Council cleared three direct qualification spots for South America in 2030, with the chance for two more through intercontinental playoffs.",
+      "published": "2026-12-16T15:19:22Z",
+      "link": "https://www.espn.com/soccer/story/_/id/50797948/fifa-council-three-direct-qualifying-spots-conmebol-2030",
+      "image": "https://a.espncdn.com/photo/2026/0831/r1709624_3_1296x729_16-9.jpg"
+    },
     {
       "headline": "European football chiefs to ask FIFA to introduce minimum rest periods for players",
       "description": "European football leaders will be asking FIFA to introduce minimum rest periods for players in order to protect their workload after international competitions like the World Cup have grown over the last decade.",
@@ -22,27 +43,6 @@
       "published": "2026-12-11T18:28:06Z",
       "link": "https://www.espn.com/soccer/story/_/id/50752979/netflix-wins-us-world-cup-broadcast-rights-2030-2034-ap-sources",
       "image": "https://a.espncdn.com/photo/2026/0729/r1695066_1296x729_16-9.jpg"
-    },
-    {
-      "headline": "FIFA cancels in-person The Best gala with online relaunch planned for 2027",
-      "description": "FIFA said there will be no in-person gala for the 2026 The Best awards ceremony with an online relaunch set for 2027.",
-      "published": "2026-12-11T17:21:21Z",
-      "link": "https://www.espn.com/soccer/story/_/id/50752626/fifa-cancels-best-gala-online-relaunch-dubai-2027",
-      "image": "https://a.espncdn.com/photo/2026/1210/r1758415_1296x729_16-9.jpg"
-    },
-    {
-      "headline": "China, South Korea lead 8 Asian countries backing Infantino FIFA reelection",
-      "description": "China and South Korea as well as six other Asian countries have publicly backed FIFA president Gianni Infantino for reelection.",
-      "published": "2026-12-08T11:54:44Z",
-      "link": "https://www.espn.com/soccer/story/_/id/50721263/china-south-korea-8-asian-countries-fifa-infantino",
-      "image": "https://a.espncdn.com/photo/2026/1015/r1731163_1296x729_16-9.jpg"
-    },
-    {
-      "headline": "Players' Council wants seats, votes at FIFA's top table",
-      "description": "A group of former and current players asked FIFA for formal recognition with a request for two voting seats on the governing body's ruling council.",
-      "published": "2026-12-03T16:15:17Z",
-      "link": "https://www.espn.com/soccer/story/_/id/50675901/players-council-wants-seats-votes-fifa-council",
-      "image": "https://a.espncdn.com/photo/2023/1230/r1271950_1296x729_16-9.jpg"
     }
   ]
 }

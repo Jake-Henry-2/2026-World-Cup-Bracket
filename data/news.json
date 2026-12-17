@@ -1,7 +1,14 @@
 {
-  "lastUpdated": "2026-12-17T19:59:12.064Z",
+  "lastUpdated": "2026-12-17T23:30:35.509Z",
   "source": "ESPN",
   "articles": [
+    {
+      "headline": "FIFA 'surprised' by Belgium weighing legal action over Balogun case",
+      "description": "FIFA said it was \"surprised\" by the Belgium FA's statement that it was considering legal action as it continues to push for answers over the Folarin Balogun case.",
+      "published": "2026-12-17T20:29:07Z",
+      "link": "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban",
+      "image": "https://a.espncdn.com/photo/2026/0718/r1691026_1296x729_16-9.jpg"
+    },
     {
       "headline": "FIFA shuts down plan for 64-team World Cup in 2030, entry quotas agreed for 48",
       "description": "FIFA shut down a proposal for a 64-team men's World Cup in 2030 by confirming entry quotas Thursday for another edition of 48 teams.",
@@ -36,13 +43,6 @@
       "published": "2026-12-14T10:27:58Z",
       "link": "https://www.espn.com/espn/story/_/id/50778264/former-fifa-nba-execs-real-madrid-external-advisor-unite-fight-stadium-decay-africa",
       "image": "https://a.espncdn.com/photo/2017/0729/r237513_1296x729_16-9.jpg"
-    },
-    {
-      "headline": "AP sources: Netflix wins U.S. World Cup broadcast rights for 2030, 2034",
-      "description": "Netflix has won the U.S. rights to stream the 2030 and 2034 men's World Cups, three people with knowledge of the negotiations told The Associated Press on Friday.",
-      "published": "2026-12-11T18:28:06Z",
-      "link": "https://www.espn.com/soccer/story/_/id/50752979/netflix-wins-us-world-cup-broadcast-rights-2030-2034-ap-sources",
-      "image": "https://a.espncdn.com/photo/2026/0729/r1695066_1296x729_16-9.jpg"
     }
   ]
 }

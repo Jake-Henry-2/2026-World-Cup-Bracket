@@ -1,7 +1,14 @@
 {
-  "lastUpdated": "2026-12-18T08:48:50.539Z",
+  "lastUpdated": "2026-12-18T15:26:06.440Z",
   "source": "ESPN",
   "articles": [
+    {
+      "headline": "Tevez reveals how 'special' Messi told him he would play at farewell match",
+      "description": "Carlos Tevez thanks Lionel Messi for agreeing to play in his final match in front of fans in Buenos Aires.",
+      "published": "2026-12-18T11:42:49Z",
+      "link": "https://www.espn.com/video/clip/_/id/50817354/tevez-reveals-how-special-messi-told-play-farewell-match",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_COM_SOC_Interview_Tevez_reveals_how_special_Messi_told_him_he_would_play_at_farewell_match_2026/dm_261218_COM_SOC_Interview_Tevez_reveals_how_special_Messi_told_him_he_would_play_at_farewell_match_2026.jpg"
+    },
     {
       "headline": "FIFA confirms Netflix U.S. broadcast rights for 2030, '34 World Cups",
       "description": "FIFA officially announced Thursday that Netflix won the U.S. rights to stream the 2030 and 2034 men's World Cups.",
@@ -36,13 +43,6 @@
       "published": "2026-12-16T15:19:22Z",
       "link": "https://www.espn.com/soccer/story/_/id/50797948/fifa-council-three-direct-qualifying-spots-conmebol-2030",
       "image": "https://a.espncdn.com/photo/2026/0831/r1709624_3_1296x729_16-9.jpg"
-    },
-    {
-      "headline": "European football chiefs to ask FIFA to introduce minimum rest periods for players",
-      "description": "European football leaders will be asking FIFA to introduce minimum rest periods for players in order to protect their workload after international competitions like the World Cup have grown over the last decade.",
-      "published": "2026-12-15T14:15:29Z",
-      "link": "https://www.espn.com/soccer/story/_/id/50789092/fifpro-europe-players-rest-welfare-football",
-      "image": "https://a.espncdn.com/photo/2026/1215/r1760291_1296x729_16-9.jpg"
     }
   ]
 }

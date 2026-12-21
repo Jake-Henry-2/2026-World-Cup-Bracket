@@ -1,7 +1,14 @@
 {
-  "lastUpdated": "2026-12-20T22:50:54.128Z",
+  "lastUpdated": "2026-12-21T01:39:18.381Z",
   "source": "ESPN",
   "articles": [
+    {
+      "headline": "Lionel Messi assists his Inter Miami manager in Tevez farewell",
+      "description": "Lionel Messi gets an assist for Kily González in Carlos Tevez's farewell match at La Bombonera in Argentina.",
+      "published": "2026-12-21T00:25:21Z",
+      "link": "https://www.espn.com/video/clip/_/id/50843217/lionel-messi-assists-inter-miami-manager-tevez-farewell",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_COM_SOC_Highlight_Lionel_Messi_assists_his_Inter_Miami_manager_in_Tevez_farewell_20261220_GLOBAL/dm_261220_COM_SOC_Highlight_Lionel_Messi_assists_his_Inter_Miami_manager_in_Tevez_farewell_20261220_GLOBAL.jpg"
+    },
     {
       "headline": "Burley doubts if Martinez is the correct head coach for USMNT",
       "description": "The FC TV crew react to reports linking Roberto Martinez to the USMNT head coach position.",
@@ -36,13 +43,6 @@
       "published": "2026-12-16T17:01:18Z",
       "link": "https://www.espn.com/soccer/story/_/id/50800034/fifa-shuts-plan-64-team-2030-world-cup",
       "image": "https://a.espncdn.com/photo/2026/0810/r1700041_1296x729_16-9.jpg"
-    },
-    {
-      "headline": "FIFA to refocus Peace Prize after backlash to awarding it to President Trump",
-      "description": "FIFA will \"relaunch\" its controversial Peace Prize following widespread criticism over handing the inaugural award to U.S. President Donald Trump.",
-      "published": "2026-12-16T17:49:12Z",
-      "link": "https://www.espn.com/soccer/story/_/id/50799464/fifa-refocus-peace-prize-football-award-president-trump",
-      "image": "https://a.espncdn.com/photo/2026/1216/r1760717_1296x729_16-9.jpg"
     }
   ]
 }

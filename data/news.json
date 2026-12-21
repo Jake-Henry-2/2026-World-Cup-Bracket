@@ -1,12 +1,26 @@
 {
-  "lastUpdated": "2026-12-21T07:54:38.357Z",
+  "lastUpdated": "2026-12-21T17:34:43.286Z",
   "source": "ESPN",
   "articles": [
     {
+      "headline": "How new USMNT boss Roberto Martínez will be different from Mauricio Pochettino",
+      "description": "The U.S. Soccer Federation's hiring of Roberto Martínez is mainly about getting the team into the quarterfinals of a World Cup. Can he improve on Mauricio Pochettino's foundations?",
+      "published": "2026-12-21T14:51:21Z",
+      "link": "https://www.espn.com/soccer/story/_/id/50846666/usmnt-roberto-martinez-pochettino-ussf-world-cup",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762743_1296x729_16-9.jpg"
+    },
+    {
+      "headline": "ESPN's (unofficial) South African Football Awards for 2026",
+      "description": "In terms of both club and international achievements, 2026 was an historic year for South African football.",
+      "published": "2026-12-21T10:22:30Z",
+      "link": "https://www.espn.com/espn/story/_/id/50847152/espn-unofficial-south-african-football-awards-2026",
+      "image": "https://a.espncdn.com/photo/2026/0915/r1716929_1296x729_16-9.jpg"
+    },
+    {
       "headline": "Lionel Messi assists his Inter Miami manager in Tevez farewell",
       "description": "Lionel Messi gets an assist for Kily González in Carlos Tevez's farewell match at La Bombonera in Argentina.",
-      "published": "2026-12-21T00:25:21Z",
-      "link": "https://www.espn.com/video/clip/_/id/50843217/lionel-messi-assists-inter-miami-manager-tevez-farewell",
+      "published": "2026-12-21T08:48:35Z",
+      "link": "https://www.espn.com/video/clip/_/id/50843217/messi-assists-inter-miami-manager-tevez-farewell",
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_COM_SOC_Highlight_Lionel_Messi_assists_his_Inter_Miami_manager_in_Tevez_farewell_20261220_GLOBAL/dm_261220_COM_SOC_Highlight_Lionel_Messi_assists_his_Inter_Miami_manager_in_Tevez_farewell_20261220_GLOBAL.jpg"
     },
     {
@@ -29,20 +43,6 @@
       "published": "2026-12-18T01:13:12Z",
       "link": "https://www.espn.com/soccer/story/_/id/50813725/fifa-netflix-us-broadcast-2030-2034-world-cups",
       "image": "https://a.espncdn.com/photo/2026/0827/r1707823_1296x729_16-9.jpg"
-    },
-    {
-      "headline": "FIFA 'surprised' by Belgium weighing legal action over Balogun case",
-      "description": "FIFA said it was \"surprised\" by the Belgium FA's statement that it was considering legal action as it continues to push for answers over the Folarin Balogun case.",
-      "published": "2026-12-17T20:29:07Z",
-      "link": "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban",
-      "image": "https://a.espncdn.com/photo/2026/0718/r1691026_1296x729_16-9.jpg"
-    },
-    {
-      "headline": "FIFA shuts down plan for 64-team World Cup in 2030, entry quotas agreed for 48",
-      "description": "FIFA shut down a proposal for a 64-team men's World Cup in 2030 by confirming entry quotas Thursday for another edition of 48 teams.",
-      "published": "2026-12-16T17:01:18Z",
-      "link": "https://www.espn.com/soccer/story/_/id/50800034/fifa-shuts-plan-64-team-2030-world-cup",
-      "image": "https://a.espncdn.com/photo/2026/0810/r1700041_1296x729_16-9.jpg"
     }
   ]
 }

@@ -1,7 +1,14 @@
 {
-  "lastUpdated": "2026-12-21T23:47:59.012Z",
+  "lastUpdated": "2026-12-22T04:24:17.075Z",
   "source": "ESPN",
   "articles": [
+    {
+      "headline": "Is Roberto Martínez the right man for the USMNT?",
+      "description": "Shaka Hislop and Stewart Robson discuss the USMNT's appointment of Roberto Martínez and whether he is the right fit for the national team.",
+      "published": "2026-12-22T00:17:59Z",
+      "link": "https://www.espn.com/video/clip/_/id/50852667/is-roberto-martinez-right-man-usmnt",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/dm_261221_COM_SOC_ANALYSIS_Is_Roberto_Martinez_the_right_man_for_the_USMNT_2026_12_22/dm_261221_COM_SOC_ANALYSIS_Is_Roberto_Martinez_the_right_man_for_the_USMNT_2026_12_22.jpg"
+    },
     {
       "headline": "How new USMNT boss Roberto Martínez will be different from Mauricio Pochettino",
       "description": "The U.S. Soccer Federation's hiring of Roberto Martínez is mainly about getting the team into the quarterfinals of a World Cup. Can he improve on Mauricio Pochettino's foundations?",
@@ -36,13 +43,6 @@
       "published": "2026-12-18T11:42:49Z",
       "link": "https://www.espn.com/video/clip/_/id/50817354/tevez-reveals-how-special-messi-told-play-farewell-match",
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_COM_SOC_Interview_Tevez_reveals_how_special_Messi_told_him_he_would_play_at_farewell_match_2026/dm_261218_COM_SOC_Interview_Tevez_reveals_how_special_Messi_told_him_he_would_play_at_farewell_match_2026.jpg"
-    },
-    {
-      "headline": "FIFA confirms Netflix U.S. broadcast rights for 2030, '34 World Cups",
-      "description": "FIFA officially announced Thursday that Netflix won the U.S. rights to stream the 2030 and 2034 men's World Cups.",
-      "published": "2026-12-18T01:13:12Z",
-      "link": "https://www.espn.com/soccer/story/_/id/50813725/fifa-netflix-us-broadcast-2030-2034-world-cups",
-      "image": "https://a.espncdn.com/photo/2026/0827/r1707823_1296x729_16-9.jpg"
     }
   ]
 }

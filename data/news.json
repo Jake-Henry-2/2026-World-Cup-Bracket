@@ -1,7 +1,14 @@
 {
-  "lastUpdated": "2026-12-22T04:24:17.075Z",
+  "lastUpdated": "2026-12-22T11:56:12.146Z",
   "source": "ESPN",
   "articles": [
+    {
+      "headline": "Martínez hopes to continue the USMNT's 'great momentum'",
+      "description": "Roberto Martínez speaks about facing Mexico in his first match in charge of the USMNT.",
+      "published": "2026-12-22T09:36:38Z",
+      "link": "https://www.espn.com/video/clip/_/id/50856255/martinez-hopes-continue-usmnt-great-momentum",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/dm_261222_COM_SOC_Interview_Martinez_hopes_to_continue_the_USMNTs_great_momentum__20261222_GLOBAL/dm_261222_COM_SOC_Interview_Martinez_hopes_to_continue_the_USMNTs_great_momentum__20261222_GLOBAL.jpg"
+    },
     {
       "headline": "Is Roberto Martínez the right man for the USMNT?",
       "description": "Shaka Hislop and Stewart Robson discuss the USMNT's appointment of Roberto Martínez and whether he is the right fit for the national team.",
@@ -36,13 +43,6 @@
       "published": "2026-12-18T23:33:38Z",
       "link": "https://www.espn.com/video/clip/_/id/50821573/burley-doubts-martinez-correct-head-coach-usmnt",
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_COM_SOC_Analysis_Burley_doubts_if_Martinez_is_the_correct_head_coach_for_USMNT_GLOBAL_2026-12-18/dm_261218_COM_SOC_Analysis_Burley_doubts_if_Martinez_is_the_correct_head_coach_for_USMNT_GLOBAL_2026-12-18.jpg"
-    },
-    {
-      "headline": "Tevez reveals how 'special' Messi told him he would play at farewell match",
-      "description": "Carlos Tevez thanks Lionel Messi for agreeing to play in his final match in front of fans in Buenos Aires.",
-      "published": "2026-12-18T11:42:49Z",
-      "link": "https://www.espn.com/video/clip/_/id/50817354/tevez-reveals-how-special-messi-told-play-farewell-match",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_COM_SOC_Interview_Tevez_reveals_how_special_Messi_told_him_he_would_play_at_farewell_match_2026/dm_261218_COM_SOC_Interview_Tevez_reveals_how_special_Messi_told_him_he_would_play_at_farewell_match_2026.jpg"
     }
   ]
 }

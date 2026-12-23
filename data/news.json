@@ -1,7 +1,14 @@
 {
-  "lastUpdated": "2026-12-23T03:39:52.655Z",
+  "lastUpdated": "2026-12-23T10:56:19.839Z",
   "source": "ESPN",
   "articles": [
+    {
+      "headline": "Nigeria proud of Amaju Pinnick's 2030 FIFA World Cup appointment",
+      "description": "Chairman of Nigeria's National Sports Commission Shehu Dikko says the country is proud of the appointment of former NFF president Amaju Pinnick to the Advisory Council of the Morocco 2030 Foundation.",
+      "published": "2026-12-23T07:34:44Z",
+      "link": "https://www.espn.com/espn/story/_/id/50865245/nigeria-proud-amaju-pinnick-2030-fifa-world-cup-appointment",
+      "image": "https://a.espncdn.com/photo/2022/0413/r999053_1296x729_16-9.jpg"
+    },
     {
       "headline": "Martínez hopes to continue the USMNT's 'great momentum'",
       "description": "Roberto Martínez speaks about facing Mexico in his first match in charge of the USMNT.",
@@ -36,13 +43,6 @@
       "published": "2026-12-21T08:48:35Z",
       "link": "https://www.espn.com/video/clip/_/id/50843217/messi-assists-inter-miami-manager-tevez-farewell",
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_COM_SOC_Highlight_Lionel_Messi_assists_his_Inter_Miami_manager_in_Tevez_farewell_20261220_GLOBAL/dm_261220_COM_SOC_Highlight_Lionel_Messi_assists_his_Inter_Miami_manager_in_Tevez_farewell_20261220_GLOBAL.jpg"
-    },
-    {
-      "headline": "Burley doubts if Martinez is the correct head coach for USMNT",
-      "description": "The FC TV crew react to reports linking Roberto Martinez to the USMNT head coach position.",
-      "published": "2026-12-18T23:33:38Z",
-      "link": "https://www.espn.com/video/clip/_/id/50821573/burley-doubts-martinez-correct-head-coach-usmnt",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_COM_SOC_Analysis_Burley_doubts_if_Martinez_is_the_correct_head_coach_for_USMNT_GLOBAL_2026-12-18/dm_261218_COM_SOC_Analysis_Burley_doubts_if_Martinez_is_the_correct_head_coach_for_USMNT_GLOBAL_2026-12-18.jpg"
     }
   ]
 }

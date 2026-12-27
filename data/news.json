@@ -1,7 +1,14 @@
 {
-  "lastUpdated": "2026-12-26T22:31:13.069Z",
+  "lastUpdated": "2026-12-27T01:51:46.151Z",
   "source": "ESPN",
   "articles": [
+    {
+      "headline": "Fjørtoft: It would be a risk for Vinícius Júnior to go to Arsenal",
+      "description": "Jan Åge Fjørtoft expresses his worries regarding Vinícius Júnior to Arsenal transfer rumours.",
+      "published": "2026-12-26T23:59:37Z",
+      "link": "https://www.espn.com/video/clip/_/id/50887469/a-risk-vinicius-junior-go-arsenal",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/dm_261226_Fjortoft_It_would_be_a_risk_for_Vinicius_Junior_to_go_to_Arsenal/dm_261226_Fjortoft_It_would_be_a_risk_for_Vinicius_Junior_to_go_to_Arsenal.jpg"
+    },
     {
       "headline": "How USMNT's Jack McGlynn bounced back after 'worst day of my life' World Cup snub",
       "description": "Midfielder Jack McGlynn missed out on the USMNT's 2026 World Cup squad, but he tells ESPN how a move to Stoke City has reinvigorated his career.",
@@ -36,13 +43,6 @@
       "published": "2026-12-22T09:36:38Z",
       "link": "https://www.espn.com/video/clip/_/id/50856255/martinez-hopes-continue-usmnt-great-momentum",
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/dm_261222_COM_SOC_Interview_Martinez_hopes_to_continue_the_USMNTs_great_momentum__20261222_GLOBAL/dm_261222_COM_SOC_Interview_Martinez_hopes_to_continue_the_USMNTs_great_momentum__20261222_GLOBAL.jpg"
-    },
-    {
-      "headline": "Is Roberto Martínez the right man for the USMNT?",
-      "description": "Shaka Hislop and Stewart Robson discuss the USMNT's appointment of Roberto Martínez and whether he is the right fit for the national team.",
-      "published": "2026-12-22T00:17:59Z",
-      "link": "https://www.espn.com/video/clip/_/id/50852667/is-roberto-martinez-right-man-usmnt",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/dm_261221_COM_SOC_ANALYSIS_Is_Roberto_Martinez_the_right_man_for_the_USMNT_2026_12_22/dm_261221_COM_SOC_ANALYSIS_Is_Roberto_Martinez_the_right_man_for_the_USMNT_2026_12_22.jpg"
     }
   ]
 }

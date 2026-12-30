@@ -1,7 +1,14 @@
 {
-  "lastUpdated": "2026-12-30T07:54:46.488Z",
+  "lastUpdated": "2026-12-30T15:46:22.711Z",
   "source": "ESPN",
   "articles": [
+    {
+      "headline": "Lautaro Martínez: World Cup winner vs. England will be remembered alongside Maradona",
+      "description": "Argentina striker Lautaro Martínez has compared his World Cup goal against England to a famous strike from Diego Maradona back in 1986.",
+      "published": "2026-12-30T10:30:08Z",
+      "link": "https://www.espn.com/soccer/story/_/id/50918646/lautaro-martinez-world-cup-winner-england-diego-maradona",
+      "image": "https://a.espncdn.com/photo/2026/1230/r1765552_1296x729_16-9.jpg"
+    },
     {
       "headline": "Pochettino: Balogun red card controversy impacted USMNT negatively",
       "description": "Former USMNT head coach Mauricio Pochettino believes the controversy following Folarin Balogun's red card against Bosnia and Herzegovina in the 2026 FIFA World Cup Impacted the team 'negatively'.",
@@ -36,13 +43,6 @@
       "published": "2026-12-28T01:26:04Z",
       "link": "https://www.espn.com/soccer/story/_/id/50894950/tony-popovic-steps-socceroos-boss",
       "image": "https://a.espncdn.com/photo/2025/0604/r1502564_1296x729_16-9.jpg"
-    },
-    {
-      "headline": "Fjørtoft: It would be a risk for Vinícius Júnior to go to Arsenal",
-      "description": "Jan Åge Fjørtoft expresses his worries regarding Vinícius Júnior to Arsenal transfer rumours.",
-      "published": "2026-12-26T23:59:37Z",
-      "link": "https://www.espn.com/video/clip/_/id/50887469/a-risk-vinicius-junior-go-arsenal",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/dm_261226_Fjortoft_It_would_be_a_risk_for_Vinicius_Junior_to_go_to_Arsenal/dm_261226_Fjortoft_It_would_be_a_risk_for_Vinicius_Junior_to_go_to_Arsenal.jpg"
     }
   ]
 }

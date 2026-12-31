@@ -1,7 +1,14 @@
 {
-  "lastUpdated": "2026-12-31T01:58:39.770Z",
+  "lastUpdated": "2026-12-31T09:13:10.018Z",
   "source": "ESPN",
   "articles": [
+    {
+      "headline": "USMNT's 2026 in review: A World Cup at home, Pochettino departs, new wave arrives",
+      "description": "A World Cup on home soil, a coaching change, and the arrival of a new generational talent: The USMNT had a lot to look back on in 2026.",
+      "published": "2026-12-31T09:06:48Z",
+      "link": "https://www.espn.com/soccer/story/_/id/50910380/usmnt-2026-home-world-cup-mauricio-pochettino",
+      "image": "https://a.espncdn.com/photo/2026/0706/r1685300_1296x729_16-9.jpg"
+    },
     {
       "headline": "Lautaro Martínez: World Cup winner vs. England will be remembered alongside Maradona",
       "description": "Argentina striker Lautaro Martínez has compared his World Cup goal against England to a famous strike from Diego Maradona back in 1986.",
@@ -36,13 +43,6 @@
       "published": "2026-12-28T07:31:14Z",
       "link": "https://www.espn.com/espn/story/_/id/50871895/nigerian-football-needs-saving-here-five-ways-nff-do-that",
       "image": "https://a.espncdn.com/photo/2025/1117/r1576686_1296x729_16-9.jpg"
-    },
-    {
-      "headline": "Tony Popovic steps down as Socceroos boss: 'The greatest honour of my coaching career'",
-      "description": "The Socceroos are without a coach after Football Australia confirmed on Monday that out-of-contract Tony Popovic will depart his role and take up a new position in club football.",
-      "published": "2026-12-28T01:26:04Z",
-      "link": "https://www.espn.com/soccer/story/_/id/50894950/tony-popovic-steps-socceroos-boss",
-      "image": "https://a.espncdn.com/photo/2025/0604/r1502564_1296x729_16-9.jpg"
     }
   ]
 }
